@@ -1,4 +1,4 @@
- You must want to modify an  project file: <project name>.csproj
+ You must modify  project file: <project name>.csproj
 
 Insert Linux runtime options into PropertyGroup section:
 
