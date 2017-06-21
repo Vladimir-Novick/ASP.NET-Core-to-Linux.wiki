@@ -16,8 +16,11 @@
   
 *   insert new lines :
   
-	  <RuntimeIdentifiers>win7-x64;win7-x86;ubuntu.16.04-x64;</RuntimeIdentifiers>
-	  <SuppressDockerTargets>True</SuppressDockerTargets>
+
+			<RuntimeIdentifiers>win7-x64;win7-x86;ubuntu.16.04-x64;</RuntimeIdentifiers>
+			<SuppressDockerTargets>True</SuppressDockerTargets>
+				
+
 		  
 *   PropertyGroup section look like here:
 	
