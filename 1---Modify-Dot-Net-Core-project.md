@@ -1,6 +1,6 @@
  You must modify  project file: <project name>.csproj
 
-Insert Linux runtime options into PropertyGroup section:
+* Insert Linux runtime options into PropertyGroup section:
 
        <PropertyGroup>
 			<AssemblyTitle>MicroServiceBePro.StaticTables</AssemblyTitle>
@@ -14,12 +14,12 @@ Insert Linux runtime options into PropertyGroup section:
 			<GenerateAssemblyProductAttribute>false</GenerateAssemblyProductAttribute>
 		</PropertyGroup>
   
-  insert new lines :
+*   insert new lines :
   
 	  <RuntimeIdentifiers>win7-x64;win7-x86;ubuntu.16.04-x64;</RuntimeIdentifiers>
 	  <SuppressDockerTargets>True</SuppressDockerTargets>
 		  
-  PropertyGroup section look like here:
+*   PropertyGroup section look like here:
 	
 	       <PropertyGroup>
 			<AssemblyTitle>MicroServiceBePro.StaticTables</AssemblyTitle>
