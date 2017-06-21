@@ -36,6 +36,10 @@ Those need an [Install] section with a WantedBy= that specifies the unit which t
 			
 		sudo systemctl start beprotb
 		sudo systemctl enable beprotb
+
+Ubuntu 16.04 uses systemd instead of init, so most services are done via systemctl, rather than service and /etc/init.d scripts
+
+[For more details please look Ubuntu documentation ](http://manpages.ubuntu.com/manpages/xenial/man8/update-rc.d.8.html)
 			
 * Check if it's running::
 		
