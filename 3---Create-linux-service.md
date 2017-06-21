@@ -1,10 +1,10 @@
-Create service definition file:
+* Create service definition file:
 	  
 	       /lib/systemd/system/beprotb.service
 		   
  			sudo nano /lib/systemd/system/beprotb.service
 			
-file context:
+ file context:
 			
 				[Unit]
 					Description= BeproTB
@@ -19,23 +19,23 @@ file context:
 				[Install]
 					WantedBy=bepro.target
 	  
-Make folder 
+* Make folder 
 
        /etc/systemd/system/bepro.target.wants
 
-Make service as enabled :
+* Make service as enabled :
 
 		sudo  systemctl enable /lib/systemd/system/beprotb.service
 			
-Start service :
+* Start service :
 				
 		sudo service beprotb start
 
-Check service status:
+* Check service status:
 
 			sudo service beprotb status	
 
-You can use next command: 
+* You can use next command: 
 
 			sudo service beprotb stop
 
