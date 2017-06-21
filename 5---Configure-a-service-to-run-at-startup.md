@@ -34,8 +34,8 @@ Those need an [Install] section with a WantedBy= that specifies the unit which t
 			
 * Start the service and enable at start up.			
 			
-		sudo systemctl start beprotb.service
-		sudo systemctl enable beprotb.service
+		sudo systemctl start beprotb
+		sudo systemctl enable beprotb
 			
 * Check if it's running::
 		
