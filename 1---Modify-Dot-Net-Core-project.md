@@ -36,3 +36,25 @@
 			<GenerateAssemblyCompanyAttribute>false</GenerateAssemblyCompanyAttribute>
 			<GenerateAssemblyProductAttribute>false</GenerateAssemblyProductAttribute>
 		</PropertyGroup>
+
+* Find and remove package from project: 
+	   
+		       Microsoft.ApplicationInsights.AspNetCore.
+			   
+		
+* Remove from Startup.cs ( Startup class ) next code:
+
+       if (env.IsDevelopment())
+       {
+          // This will push telemetry data through Application 
+		  // Insights pipeline faster, allowing you to view results immediately.
+          builder.AddApplicationInsightsSettings(developerMode: true);
+       }		
+			
+* Clean Solution, Rebuild All	
+
+* Run on the Command Prompt ( cmd ) and build Linux executable files
+     		
+		dot-net publish -c Release -r Ubuntu.16.04-x64
+		
+		
