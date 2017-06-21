@@ -4,7 +4,7 @@
 		   
  			sudo nano /lib/systemd/system/beprotb.service
 			
- file context:
+*  file context:
 			
 				[Unit]
 					Description= BeproTB
