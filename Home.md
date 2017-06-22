@@ -5,8 +5,8 @@ In this article, I'm going to review the steps you need to know in order to conv
 ASP.NET Core – Exceeds 1.15 Million request/s, 12.6 Gbps
 
 If you run ASP.NET Core Application as a Service on Linux you got new features for your application:
-* Get more performance
-* Make a Program Run at Startup.
+* Getting More Performance from Performance Measurement 
+* You can make a Program run on startup or boot, every time automatically.
 * Easy management  
-* Auto-restart 
-* New address for web service 
+* You can run your program with Automatic restart after a failure
+* set New web address for your service 
