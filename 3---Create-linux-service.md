@@ -26,6 +26,10 @@
 * Make service as enabled :
 
 		sudo  systemctl enable /lib/systemd/system/beprotb.service
+
+* Remove ( disable ) service:
+
+		sudo  systemctl disable beprotb.service
 			
 * Start service :
 				
