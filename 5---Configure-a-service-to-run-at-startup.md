@@ -54,3 +54,17 @@ Ubuntu 16.04 uses systemd instead of init, so most services are done via systemc
 			  CPU: 15min 28.081s
 		   CGroup: /system.slice/beprotb.service
 				   └─3876 /var/www/beprotb2/BeproTB
+### Test
+
+* To test that these are working, you can:
+
+1. Reboot the server, then verify that the service is up
+2. Search for the process number:
+		
+		sudo ps -ef | grep beprotb
+		
+3. Kill the process:
+		
+		sudo kill -9 process_number
+		
+4. Wait 2 minutes, then verify that the service is back up
