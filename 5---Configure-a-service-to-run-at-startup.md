@@ -59,6 +59,10 @@ Ubuntu 16.04 uses systemd instead of init, so most services are done via systemc
 * To test that these are working, you can:
 
 1. Reboot the server, then verify that the service is up
+		
+		sudo reboot
+		
+
 2. Search for the process number:
 		
 		sudo ps -ef | grep beprotb
