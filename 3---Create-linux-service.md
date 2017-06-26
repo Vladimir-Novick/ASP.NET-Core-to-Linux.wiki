@@ -42,9 +42,10 @@
 * You can use next command: 
 
 			sudo service beprotb stop
-
 			sudo service beprotb start
-
 			sudo service beprotb restart
-
 			sudo service beprotb status
+*    check if service enable :
+			systemctl is-enabled beprotb.service
+
+            
