@@ -14,7 +14,6 @@ Those need an [Install] section with a WantedBy= that specifies the unit which t
 		   StandardOutput=null
 		   Restart=always
 		   RestartSec= 120
-		   Restart=on-failure
 		   SystemlogIdentifier=beprotb
 		   KillMode=control-group
 		   Environment=ASPNETCORE_ENVIRONMENT=Production
@@ -34,8 +33,14 @@ Those need an [Install] section with a WantedBy= that specifies the unit which t
 			
 * Start the service and enable at start up.			
 			
-		sudo systemctl start beprotb
-		sudo systemctl enable beprotb
+ 			sudo systemctl enable /lib/systemd/system/beprotb.service
+
+This will create a symbolic link from the system's copy of the service file  :/etc/systemd/system/some_target.target.wants/beprotb.service
+
+To disable the service from starting automatically, you can type:
+
+ 			sudo systemctl disable beprotb.service
+
 
 Ubuntu 16.04 uses systemd instead of init, so most services are done via systemctl, rather than service and /etc/init.d scripts
 
