@@ -1,4 +1,4 @@
-If you want copy you files by network your must  install the Samba Server and its dependencies with apt.
+If you want copy files by network, your must  install the Samba Server and its dependencies with apt.
 
 Samba is available in the Ubuntu repositories. 
        
