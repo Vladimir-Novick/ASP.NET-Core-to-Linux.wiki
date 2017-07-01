@@ -6,17 +6,19 @@ We want to be able to run ASP.NET Core application as a service, so we will set 
 		   
  			sudo nano /lib/systemd/system/beprotb.service
 			
-Paste the following contents into your service file. Modify the value of ExecStart if necessary to match the value you found on your system. 
+Paste the following contents into your service file. Modify the value of **ExecStart** and **WorkingDirectory** if necessary to match the value you found on your system. 
 			
 				[Unit]
 					Description= BeproTB
 					
 				[Service]
 					ExecStart=/var/www/beprotb/BeproTB
+  					WorkingDirectory=/var/www/beprotb
 					Restart=always
 					RestartSec=60
 					SyslogIdentifier=beprotb
 					Environment=ASPNETCORE_ENVIRONMENT=Production
+					Environment='LOG_DIR=/var/www/beprotb/log'
 
 				[Install]
 					WantedBy=bepro.target
