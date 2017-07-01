@@ -35,9 +35,13 @@ Paste the following contents into your service file. Modify the value of **ExecS
 
 		sudo  systemctl disable beprotb.service
 			
-* Start service :
+* Start your service by typing: :
 				
 		sudo service beprotb start
+
+or 
+
+		sudo systemctl start beprotb
 
 * Check service status:
 
@@ -49,7 +53,10 @@ Paste the following contents into your service file. Modify the value of **ExecS
 			sudo service beprotb start
 			sudo service beprotb restart
 			sudo service beprotb status
-*    check if service enable :
-			systemctl is-enabled beprotb.service
 
+*    check if service enable :
+
+		
+			systemctl is-enabled beprotb.service
+		
             
