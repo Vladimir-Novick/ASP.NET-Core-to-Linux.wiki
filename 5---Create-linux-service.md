@@ -1,10 +1,12 @@
+We want to be able to run ASP.NET Core application as a service, so we will set up systemd service file.
+
 * Create service definition file:
 	  
 	       /lib/systemd/system/beprotb.service
 		   
  			sudo nano /lib/systemd/system/beprotb.service
 			
-*  file context:
+Paste the following contents into your service file. Modify the value of ExecStart if necessary to match the value you found on your system. 
 			
 				[Unit]
 					Description= BeproTB
