@@ -59,5 +59,6 @@ or
 		
 			systemctl is-enabled beprotb.service
 		
-You can check your service configuration as 
+**You can check your service configuration as**
+			
 			systemd-analyze verify beprotb.service.service
