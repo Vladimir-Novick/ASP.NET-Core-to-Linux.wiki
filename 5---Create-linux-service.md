@@ -14,7 +14,7 @@ Paste the following contents into your service file. Modify the value of **ExecS
 				[Service]
 					ExecStart=/var/www/beprotb/BeproTB
   					WorkingDirectory=/var/www/beprotb
-					Restart=always
+					Restart=on-failure
 					RestartSec=60
 					SyslogIdentifier=beprotb
 					Environment=ASPNETCORE_ENVIRONMENT=Production
@@ -59,4 +59,5 @@ or
 		
 			systemctl is-enabled beprotb.service
 		
-            
+You can check your service configuration as 
+			systemd-analyze verify beprotb.service.service
