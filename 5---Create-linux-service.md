@@ -61,4 +61,9 @@ or
 		
 **You can check your service configuration as**
 			
-			systemd-analyze verify beprotb.service.service
+			systemd-analyze verify beprotb.service
+
+**check the name of the service:**
+
+			service --status-all
+
